@@ -1,0 +1,16 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Local game data
+saves/
+*.log
+Thumbs.db
