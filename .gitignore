@@ -14,3 +14,6 @@ dist/
 saves/
 *.log
 Thumbs.db
+
+my_crew.json
+my_crew.tmp

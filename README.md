@@ -2,6 +2,16 @@
 
 A colony simulation built with Python and Pygame. Guide a small crew as they grow food, tunnel into hills, and build an industry to survive recurring hordes. Every cycle, the colony must divide its labor and power between everyday needs, expansion, and preparing for the next wave.
 
+## Try industry in 0.5.0
+
+Double-click `START.cmd` to play or `INDUSTRY.cmd` for a stocked workshop tour. The tour starts with eleven orders and the inventory open. The [station guide](ArtPreviews/IndustryStudies.png) shows idle and supplied stations and marks future resources with an asterisk.
+
+- Press **I** for stored goods, supplies at benches and cargo in transit. Scroll over the inventory or use the page arrows. Loose piles outside storage are excluded. A reserved item stays in its original column until picked up.
+- Open **Industry** for new workshops, **Workshops** for the original set and **Storage** for tanks. Placement is still free.
+- Left-click a bench. Use the arrows to pick a recipe, then choose an output quantity and **Order**. Right-click adds batches to the selected recipe and supports individual workers. **Stop** cancels remaining work. Let the current delivery or batch finish before switching recipes. **Unload** returns staged ingredients to the nearby ground.
+- Each small drawer shows an ingredient. Three marks show full batches available for that ingredient. Blue arrows mean delivery is pending, amber triangles flag missing supplies, green checks mean ready and rotating lights indicate work. Click for exact quantities.
+- The prototype still allows field butchering. A butcher table needs a knife. The number on its order counts carcasses, with yields varying by species and skill.
+
 ## First playable version
 
 ### 1. Map and terrain
